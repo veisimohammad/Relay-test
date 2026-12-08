@@ -1,0 +1,6 @@
+{
+  "name": "PiLamp",
+  "description": "4-lamp smart relay controller communicating with a Raspberry Pi 3 over WebSocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

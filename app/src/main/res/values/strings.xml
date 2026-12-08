@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">PiLamp</string>
+
+    <!-- Accessibility & General -->
+    <string name="cd_status_bar">Connection status and server settings</string>
+    <string name="cd_settings_icon">Open settings</string>
+    <string name="cd_lamp_on">Lamp is on</string>
+    <string name="cd_lamp_off">Lamp is off</string>
+    <string name="cd_turn_off_all">Turn off all lamps</string>
+    <string name="cd_copy_code">Copy to clipboard</string>
+    <string name="cd_close_sheet">Close</string>
+    <string name="cd_warning_icon">High voltage safety warning</string>
+    <string name="cd_guide_icon">Raspberry Pi setup guide</string>
+</resources>
